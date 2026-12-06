@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{18679141-D98E-4A73-82E3-B677CF2FADBB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KotoFlow.App", "src\KotoFlow.App\KotoFlow.App.csproj", "{21A461F3-C200-4A1A-99F4-1CBE9F1BE604}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AF93DD5-DB84-4933-82AC-A73F962305AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KotoFlow.Tests", "tests\KotoFlow.Tests\KotoFlow.Tests.csproj", "{E0A239A5-AB79-4E02-9525-DB9C1FE84A61}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{21A461F3-C200-4A1A-99F4-1CBE9F1BE604}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21A461F3-C200-4A1A-99F4-1CBE9F1BE604}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21A461F3-C200-4A1A-99F4-1CBE9F1BE604}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21A461F3-C200-4A1A-99F4-1CBE9F1BE604}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E0A239A5-AB79-4E02-9525-DB9C1FE84A61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E0A239A5-AB79-4E02-9525-DB9C1FE84A61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E0A239A5-AB79-4E02-9525-DB9C1FE84A61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E0A239A5-AB79-4E02-9525-DB9C1FE84A61}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{21A461F3-C200-4A1A-99F4-1CBE9F1BE604} = {18679141-D98E-4A73-82E3-B677CF2FADBB}
+		{E0A239A5-AB79-4E02-9525-DB9C1FE84A61} = {0AF93DD5-DB84-4933-82AC-A73F962305AD}
+	EndGlobalSection
+EndGlobal
