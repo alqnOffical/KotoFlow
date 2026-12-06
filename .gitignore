@@ -9,3 +9,5 @@ models/
 user_data/
 publish/
 dist/
+web/node_modules/
+web/dist/
